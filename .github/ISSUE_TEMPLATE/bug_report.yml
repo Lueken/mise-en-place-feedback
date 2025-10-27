@@ -1,0 +1,72 @@
+name: Bug Report
+description: Report a bug or issue with Mise en Place
+title: "[Bug]: "
+labels: ["bug", "user-reported"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! This helps us improve Mise en Place for everyone.
+
+        **Note:** Most bug reports are submitted automatically through the app with auto-captured information.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe what went wrong and what you expected to happen
+      placeholder: Tell us what you experienced
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can we reproduce this issue?
+      placeholder: |
+        1. Go to...
+        2. Click on...
+        3. See error...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How much does this bug impact your use of Mise en Place?
+      options:
+        - Low - Minor inconvenience
+        - Medium - Affects functionality
+        - High - Blocks important features
+        - Critical - App unusable
+      default: 1
+    validations:
+      required: true
+
+  - type: input
+    id: page_url
+    attributes:
+      label: Page URL
+      description: What page were you on when this happened?
+      placeholder: https://miseenplace.app/recipes/123
+    validations:
+      required: false
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      description: What browser and version are you using?
+      placeholder: Chrome 120, Safari 17, Firefox 121, etc.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Add any other context, screenshots, or information about the problem
+    validations:
+      required: false
